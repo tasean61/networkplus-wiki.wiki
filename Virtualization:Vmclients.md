@@ -1,0 +1,1 @@
+Hypervisor: VirtualBox | VM Name: Win10-VM | OS: Windows 10).
